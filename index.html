@@ -34,8 +34,10 @@
     // Put all audio files in this project folder, then add their filenames below.
     // You can add unlimited tracks: copy the { title, file } line and change its values.
     const playlist = [
-      // Example: { title: 'Our Song', file: 'our-song.mp3' }
+      { title: 'Banjaare', file: 'banjaare.mp3' },
+      { title: 'I Love You', file: 'i-love-you.mp3' }
     ];
+  
 
     const world=document.getElementById('world'); document.getElementById('exploreBtn').onclick=()=>{world.classList.add('open');world.setAttribute('aria-hidden','false')}; document.getElementById('closeBtn').onclick=()=>{world.classList.remove('open');world.setAttribute('aria-hidden','true')};
     const audio=document.getElementById('audio'), now=document.getElementById('nowPlaying'), trackList=document.getElementById('trackList');
