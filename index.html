@@ -27,15 +27,14 @@
 
   <aside class="music-dock"><p class="music-title">♫ Our playlist</p><div class="track-list" id="trackList"></div><p class="now" id="nowPlaying">Add track filenames in the playlist below.</p><audio id="audio" preload="metadata"></audio></aside>
   <script>
-    // Change this filename/path whenever you want to use another picture.
-    const imageSrc = 'C:/Users/KARAN SINGH/OneDrive/Pictures/Screenshots/Screenshot 2026-08-12 121050.png';
+    // This image is stored in the website folder, so it works for every visitor.
+    const imageSrc = 'WhatsApp Image 2026-08-12 at 11.43.27 AM.jpeg';
     document.getElementById('portraitImage').src = imageSrc;
 
     // Put all audio files in this project folder, then add their filenames below.
     // You can add unlimited tracks: copy the { title, file } line and change its values.
     const playlist = [
-      { title: 'I Love You', file: 'C:/Users/KARAN SINGH/Music/I love you (Full song) Bodyguard feat. Salman khan, Kareena Kapoor.mp3' },
-      { title: 'Banjaare', file: 'C:/Users/KARAN SINGH/Music/Banjaare _ Barsaat x Spider-Man (Brand New Day Edition).mp3' }
+      // Example: { title: 'Our Song', file: 'our-song.mp3' }
     ];
 
     const world=document.getElementById('world'); document.getElementById('exploreBtn').onclick=()=>{world.classList.add('open');world.setAttribute('aria-hidden','false')}; document.getElementById('closeBtn').onclick=()=>{world.classList.remove('open');world.setAttribute('aria-hidden','true')};
